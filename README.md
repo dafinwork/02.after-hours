@@ -1,22 +1,13 @@
-<p align="center"><img src="silk.gif" width="270" alt="Kafka’s spider emblem suspended in crimson silk"></p>
-
-<p align="center"><sub>✧　 0 2　 /　 M I D N I G H T　 ✧</sub></p>
-
-<h1 align="center"><em>One More Song</em></h1>
-
-<p align="center">
-Kafka, I have a confession.<br>
-I learned the name of that violin piece three weeks ago.
-</p>
-
-<p align="center">♩　 ♡　 ♫</p>
+<p align="center"><sub>02　 /　 ASTRAL EXPRESS　 ✦　 00:17</sub></p>
+<h1 align="center"><em>After Hours</em></h1>
+<p align="center"><a href="https://tenor.com/id/view/kafka-honkai-star-rail-hsr-gif-11678261988773994599"><img src="https://media1.tenor.com/m/ohGFZ5rSIGcAAAAd/kafka-honkai-star-rail.gif" width="498" alt="Kafka in close-up · GIF on Tenor"></a></p>
+<p align="center"><em>The carriage is quiet enough to hear the bow touch the strings.</em></p>
 
 <p align="center">
-I keep asking because every time I do,<br>
-you put one earbud in my ear, lean a little closer,<br>
-and start it from the beginning.
+<sub>01</sub>　 Bach　 ·　 Air on the G String<br>
+<sub>02</sub>　 Saint-Saëns　 ·　 Danse macabre<br>
+<sub>03</sub>　 Debussy　 ·　 Clair de lune
 </p>
 
-<p align="center"><em>So what’s this one called again?<br>Dafin ♡</em></p>
-
-<p align="center">✧　 <a href="https://github.com/dafinwork/01.dear-kafka">← First letter　⋅　Dear Kafka</a>　 ✧</p>
+<p align="center"><img src="silk.gif" width="148" alt="Crimson silk"></p>
+<p align="center"><sub><a href="https://github.com/dafinwork/01.dear-kafka">← Dear Kafka</a>　 ✦　 <a href="https://tenor.com/id/view/kafka-honkai-star-rail-hsr-gif-11678261988773994599">GIF on Tenor</a></sub></p>
