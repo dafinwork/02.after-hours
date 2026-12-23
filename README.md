@@ -3,11 +3,11 @@
 <p align="center"><a href="https://tenor.com/id/view/kafka-honkai-star-rail-hsr-gif-11678261988773994599"><img src="https://media1.tenor.com/m/ohGFZ5rSIGcAAAAd/kafka-honkai-star-rail.gif" width="498" alt="Kafka in close-up · GIF on Tenor"></a></p>
 <p align="center"><em>The carriage is quiet enough to hear the bow touch the strings.</em></p>
 
+<p align="center"><sub>▶　 LISTEN ON SPOTIFY</sub></p>
 <p align="center">
-<sub>01</sub>　 Bach　 ·　 Air on the G String<br>
-<sub>02</sub>　 Saint-Saëns　 ·　 Danse macabre<br>
-<sub>03</sub>　 Debussy　 ·　 Clair de lune
+<sub>01</sub>　 <a href="https://open.spotify.com/track/7Hyj7afUswsQ4tFAFiKWiR">Bach　 ·　 Air on the G String</a><br>
+<sub>02</sub>　 <a href="https://open.spotify.com/track/6Lcyyhm0rQb8Iu3xQz359Q">Saint-Saëns　 ·　 Danse macabre</a><br>
+<sub>03</sub>　 <a href="https://open.spotify.com/track/4Xrn67uTxLAKJuXa1rJflG">Debussy　 ·　 Clair de lune</a>
 </p>
 
-<p align="center"><img src="silk.gif" width="148" alt="Crimson silk"></p>
 <p align="center"><sub><a href="https://github.com/dafinwork/01.dear-kafka">← Dear Kafka</a>　 ✦　 <a href="https://tenor.com/id/view/kafka-honkai-star-rail-hsr-gif-11678261988773994599">GIF on Tenor</a></sub></p>
