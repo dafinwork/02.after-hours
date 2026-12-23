@@ -1,4 +1,4 @@
-<img src="cover.png" width="100%" alt="After Hours • a playlist by finny • 3 tracks • 17 min 14 sec">
+<img src="cover.gif" width="100%" alt="After Hours • a playlist by finny • 3 tracks • 17 min 14 sec">
 
 <p align="center"><sub>✦　 ASTRAL EXPRESS　 /　 00:17　 ✦</sub></p>
 
